@@ -1,17 +1,13 @@
 <div align="center">
-
-<!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0ea5e9&height=210&section=header&text=Lucas%20Cavalheiro&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%E2%80%A2%20Desktop%20e%20Mobile%20%E2%80%A2%20Engenharia%20Eletr%C3%B4nica&descSize=17&descAlignY=62&animation=fadeIn" alt="Lucas Cavalheiro Banner" />
-
-<!-- Typing Subtitle -->
-<a href="https://github.com/LucasCavalheiro21">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Construindo+apps+Desktop+%26+Mobile+multiplataforma;Desenvolvedor+Full+Stack+com+React%2C+TypeScript+%26+Node.js;Programa%C3%A7%C3%A3o+de+rob%C3%B4s+aut%C3%B4nomos+no+Projeto+Carranca+(UPE);Criando+jogos+mobile+%26+projetos+embarcados+em+C%2B%2B" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Badges de Contato & Status -->
-<p>
+  <!-- Header Banner -->
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0ea5e9&height=185&section=header&text=Lucas%20Cavalheiro&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%E2%80%A2%20Desktop%20e%20Mobile%20%E2%80%A2%20Engenharia%20Eletr%C3%B4nica&descSize=17&descAlignY=63&animation=fadeIn" alt="Lucas Cavalheiro Banner" />
+  <!-- Typing Subtitle -->
+  <a href="https://github.com/LucasCavalheiro21">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=34&lines=Construindo+apps+Desktop+%26+Mobile+multiplataforma;Desenvolvedor+Full+Stack+com+React%2C+TypeScript+%26+Node.js;Programa%C3%A7%C3%A3o+de+rob%C3%B4s+aut%C3%B4nomos+no+Projeto+Carranca+(UPE);Criando+jogos+mobile+%26+projetos+embarcados+em+C%2B%2B" alt="Typing SVG" />
+  </a>
+  <br/>
+  <!-- Badges de Contato & Status -->
+  <p>
   <a href="https://www.linkedin.com/in/lucascavalheiro21">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
