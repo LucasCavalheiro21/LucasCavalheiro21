@@ -5,7 +5,7 @@
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/LucasCavalheiro21">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Construindo+apps+desktop+offline+com+Electron+%26+SQLite;Desenvolvedor+Full+Stack+com+React%2C+TypeScript+%26+Node.js;Criando+jogos+mobile+em+Godot+%26+projetos+em+C%2B%2B;Estudante+de+Engenharia+Eletr%C3%B4nica+na+UPE" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Construindo+apps+desktop+offline+com+Electron+%26+SQLite;Desenvolvedor+Full+Stack+com+React%2C+TypeScript+%26+Node.js;Programa%C3%A7%C3%A3o+de+rob%C3%B4s+aut%C3%B4nomos+no+Projeto+Carranca+(UPE);Criando+jogos+mobile+em+Godot+%26+projetos+embarcados+em+C%2B%2B" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -30,9 +30,10 @@
 
 ## 🧑🏻‍💻 Sobre Mim
 
-Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira para o desenvolvimento **Full Stack** e **aplicações desktop**. Gosto de transformar ideias em produtos completos — do design e modelagem de dados até segurança, criptografia e empacotamento final — sempre prezando por código limpo e boa arquitetura.
+Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira para o desenvolvimento **Full Stack** e **aplicações desktop**, além de atuar com programação embarcada em robótica universitária. Gosto de transformar ideias em produtos completos — do design e modelagem de dados até segurança, criptografia e empacotamento final — sempre prezando por código limpo e boa arquitetura.
 
 - 🎓 **Formação:** Engenharia Eletrônica — Universidade de Pernambuco (UPE)
+- 🤖 **Projeto de Extensão:** Integrante da área de **Programação** do **Carranca** (UPE), desenvolvendo firmware em **C++ / ESP32**, calibração de sensores e controle **PID/PD** para robôs seguidores de linha autônomos
 - 🚀 **Bootcamp:** Desenvolvimento Full Stack na **Escola Atlântico Avanti** (APIs robustas, modelagem de dados e trabalho em squad)
 - 💻 **Foco atual:** Aplicações web e desktop offline-first (`Electron`, `React`, `TypeScript`, `Node.js`, `SQLite`) e jogos mobile (`Godot`)
 - 📚 **Estudando:** Arquitetura de software, padrões de projeto, autenticação/segurança, Clean Code e escalabilidade
@@ -45,7 +46,7 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📅 Life Planner</h3>
+      <p><strong>📅 Life Planner</strong></p>
       <p>
         <img src="https://img.shields.io/badge/v0.1.0-7c6cf0?style=flat-square" alt="v0.1.0" />
         <img src="https://img.shields.io/badge/Desktop-Windows-357EC7?style=flat-square" alt="Windows" />
@@ -56,7 +57,7 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
       <p><code>Electron</code> <code>React 19</code> <code>TypeScript</code> <code>Tailwind</code> <code>SQLite</code> <code>Zod</code> <code>Vitest</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 Secret Locker</h3>
+      <p><strong>🔐 Secret Locker</strong></p>
       <p>
         <img src="https://img.shields.io/badge/v1.1.2-2E7CA0?style=flat-square" alt="v1.1.2" />
         <img src="https://img.shields.io/badge/AES--256--GCM-FF8800?style=flat-square" alt="AES-256-GCM" />
@@ -69,7 +70,7 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐱 Meow Merge</h3>
+      <p><strong>🐱 Meow Merge</strong></p>
       <p>
         <img src="https://img.shields.io/badge/Mobile-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
         <img src="https://img.shields.io/badge/Godot-4.7-478CBF?style=flat-square&logo=godot-engine&logoColor=white" alt="Godot 4.7" />
@@ -78,18 +79,18 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
       <p><code>Godot 4.7</code> <code>GDScript</code> <code>Android</code> <code>Figma</code> <code>AdMob</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🌐 <a href="https://github.com/LucasCavalheiro21/avanti-frontend">Avanti Full Stack</a> (<a href="https://github.com/LucasCavalheiro21/avanti-backend">Backend</a>)</h3>
+      <p><strong>🤖 <a href="https://github.com/LucasCavalheiro21/buzzline-carranca">Projeto Carranca — Freio do Samba</a></strong></p>
       <p>
-        <img src="https://img.shields.io/badge/Full%20Stack-6366f1?style=flat-square" alt="Full Stack" />
-        <img src="https://img.shields.io/badge/Bootcamp-Atl%C3%A2ntico%20Avanti-0ea5e9?style=flat-square" alt="Atlântico Avanti" />
+        <img src="https://img.shields.io/badge/Extens%C3%A3o-UPE-f59e0b?style=flat-square" alt="Extensão UPE" />
+        <img src="https://img.shields.io/badge/Rob%C3%B3tica-ESP32%20%2F%20C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="ESP32 / C++" />
       </p>
-      <p>Aplicação web completa construída na Squad 02 do Bootcamp Atlântico Avanti, unindo front-end moderno em React com API REST estruturada, modelagem relacional e boas práticas de versionamento em equipe.</p>
-      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code></p>
+      <p>Firmware embarcado desenvolvido na área de <strong>Programação do projeto de extensão Carranca (UPE)</strong> para robô seguidor de linha autônomo em ESP32, com calibração automática de sensores, controle PID sintonizado e roteiro estruturado de testes em pista.</p>
+      <p><code>C++</code> <code>ESP32</code> <code>Arduino</code> <code>Controle PID</code> <code>Sistemas Embarcados</code></p>
     </td>
   </tr>
 </table>
 
-> 💡 Também desenvolvo projetos de sistemas embarcados, automação e eletrônica em **C++** e **Python** — como [`buzzline-carranca`](https://github.com/LucasCavalheiro21/buzzline-carranca), [`Vigilante`](https://github.com/LucasCavalheiro21/Vigilante) e [`Semaforo-2.0`](https://github.com/LucasCavalheiro21/Semaforo-2.0).
+> 💡 **Outros projetos públicos:** aplicação Full Stack do Bootcamp Atlântico Avanti ([`avanti-frontend`](https://github.com/LucasCavalheiro21/avanti-frontend) & [`avanti-backend`](https://github.com/LucasCavalheiro21/avanti-backend)), além de projetos em Python e C++ como [`Vigilante`](https://github.com/LucasCavalheiro21/Vigilante) e [`Semaforo-2.0`](https://github.com/LucasCavalheiro21/Semaforo-2.0).
 
 ---
 
@@ -110,9 +111,9 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
   <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mysql,sqlite&theme=dark" alt="Backend e Bancos de Dados" />
 </p>
 
-**Ferramentas & Qualidade**
+**Ferramentas, Embarcados & Qualidade**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vitest&theme=dark" alt="Ferramentas e Qualidade" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vitest,arduino&theme=dark" alt="Ferramentas, Embarcados e Qualidade" />
 </p>
 
 <details>
@@ -122,7 +123,7 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
     <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
     <img src="https://img.shields.io/badge/Axios-671ddf?style=flat-square&logo=axios&logoColor=white" alt="Axios" />
     <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=react-router&logoColor=white" alt="React Router" />
-    <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" alt="REST API" />
+    <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=api&logoColor=white" alt="REST API" />
     <img src="https://img.shields.io/badge/Insomnia-5849be?style=flat-square&logo=insomnia&logoColor=white" alt="Insomnia" />
     <img src="https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white" alt="DBeaver" />
     <img src="https://img.shields.io/badge/electron--builder-1e293b?style=flat-square&logo=electron&logoColor=61DAFB" alt="electron-builder" />
@@ -134,8 +135,8 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api?username=LucasCavalheiro21&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br&hide_border=true&bg_color=0d1117" alt="Estatísticas do GitHub" />
-  <img height="175" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=LucasCavalheiro21&theme=tokyonight&layout=compact&langs_count=8&locale=pt-br&hide_border=true&bg_color=0d1117" alt="Linguagens mais usadas" />
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LucasCavalheiro21&theme=tokyonight" alt="Estatísticas do GitHub" />
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LucasCavalheiro21&theme=tokyonight" alt="Linguagens por Repositório" />
   <br/>
   <img height="175" src="https://streak-stats.demolab.com?user=LucasCavalheiro21&theme=tokyonight&locale=pt_BR&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </div>
