@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0ea5e9&height=210&section=header&text=Lucas%20Cavalheiro&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%E2%80%A2%20Apps%20Desktop%20%E2%80%A2%20Engenharia%20Eletr%C3%B4nica&descSize=17&descAlignY=62&animation=fadeIn" alt="Lucas Cavalheiro Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0ea5e9&height=210&section=header&text=Lucas%20Cavalheiro&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%E2%80%A2%20Desktop%20%26%20Mobile%20%E2%80%A2%20Engenharia%20Eletr%C3%B4nica&descSize=17&descAlignY=62&animation=fadeIn" alt="Lucas Cavalheiro Banner" />
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/LucasCavalheiro21">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Construindo+apps+desktop+com+Electron+%26+SQLite;Desenvolvedor+Full+Stack+com+React%2C+TypeScript+%26+Node.js;Programa%C3%A7%C3%A3o+de+rob%C3%B4s+aut%C3%B4nomos+no+Projeto+Carranca+(UPE);Criando+jogos+mobile+%26+projetos+embarcados+em+C%2B%2B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Construindo+apps+Desktop+%26+Mobile+multiplataforma;Desenvolvedor+Full+Stack+com+React%2C+TypeScript+%26+Node.js;Programa%C3%A7%C3%A3o+de+rob%C3%B4s+aut%C3%B4nomos+no+Projeto+Carranca+(UPE);Criando+jogos+mobile+%26+projetos+embarcados+em+C%2B%2B" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -30,12 +30,12 @@
 
 ## 🧑🏻‍💻 Sobre Mim
 
-Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira para o desenvolvimento **Full Stack** e **aplicações desktop**, além de atuar com programação embarcada em robótica universitária. Gosto de transformar ideias em produtos completos, desde design e modelagem de dados até segurança, criptografia e empacotamento final, sempre prezando por código limpo e boa arquitetura.
+Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira para o desenvolvimento **Full Stack**, **Desktop** e **Mobile**, além de atuar com programação embarcada em robótica universitária. Gosto de transformar ideias em produtos completos, desde design e modelagem de dados até segurança, criptografia e empacotamento final, sempre prezando por código limpo e boa arquitetura.
 
 - 🎓 **Formação:** Engenharia Eletrônica — Universidade de Pernambuco (UPE)
 - 🤖 **Projeto de Extensão:** Integrante da área de **Programação** do **Carranca** (UPE), desenvolvendo firmware em **C++ / ESP32**, calibração de sensores e controle **PID/PD** para robôs seguidores de linha autônomos
 - 🚀 **Bootcamp:** Desenvolvimento Full Stack na **Escola Atlântico Avanti** (APIs robustas, modelagem de dados e trabalho em squad)
-- 💻 **Foco atual:** Aplicações web e desktop e jogos mobile
+- 💻 **Foco atual:** Aplicações web, desktop e mobile, além de jogos
 - 📚 **Estudando:** Arquitetura de software, padrões de projeto, autenticação/segurança, Clean Code e escalabilidade
 - 🎮 **Fora do código:** Animes e jogos, que alimentam meu pensamento estratégico e criatividade
 
@@ -50,10 +50,11 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
       <p>
         <img src="https://img.shields.io/badge/v0.1.0-7c6cf0?style=flat-square" alt="v0.1.0" />
         <img src="https://img.shields.io/badge/Desktop-Windows-357EC7?style=flat-square" alt="Windows" />
+        <img src="https://img.shields.io/badge/Mobile-Em%20breve-8b5cf6?style=flat-square" alt="Mobile Em breve" />
         <img src="https://img.shields.io/badge/100%25%20Offline-34d399?style=flat-square" alt="Offline" />
         <img src="https://img.shields.io/badge/Privado-475569?style=flat-square&logo=lock&logoColor=white" alt="Repositório Privado" />
       </p>
-      <p>Super planner pessoal para Windows reunindo <strong>rotina & hábitos</strong>, <strong>Kanban</strong>, <strong>agenda com recorrência avançada</strong>, <strong>estudos</strong>, <strong>financeiro completo</strong>, notas e busca global — com bloqueio por PIN/<code>scrypt</code>, chave de recuperação offline e zero segundo plano.</p>
+      <p>Super planner pessoal para Windows <em>(versão mobile em breve)</em> reunindo <strong>rotina & hábitos</strong>, <strong>Kanban</strong>, <strong>agenda com recorrência avançada</strong>, <strong>estudos</strong>, <strong>financeiro completo</strong>, notas e busca global — com bloqueio por PIN/<code>scrypt</code>, chave de recuperação offline e zero segundo plano.</p>
       <p><code>Electron</code> <code>React 19</code> <code>TypeScript</code> <code>Tailwind</code> <code>SQLite</code> <code>Zod</code> <code>Vitest</code></p>
     </td>
     <td width="50%" valign="top">
@@ -61,10 +62,11 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
       <p>
         <img src="https://img.shields.io/badge/v1.1.2-2E7CA0?style=flat-square" alt="v1.1.2" />
         <img src="https://img.shields.io/badge/AES--256--GCM-FF8800?style=flat-square" alt="AES-256-GCM" />
+        <img src="https://img.shields.io/badge/Mobile-Em%20breve-8b5cf6?style=flat-square" alt="Mobile Em breve" />
         <img src="https://img.shields.io/badge/100%25%20Offline-02C732?style=flat-square" alt="Offline" />
         <img src="https://img.shields.io/badge/Privado-475569?style=flat-square&logo=lock&logoColor=white" alt="Repositório Privado" />
       </p>
-      <p>Cofre pessoal de senhas, cartões, documentos e notas seguras para Windows. Conta com <strong>criptografia AES-256-GCM + scrypt</strong>, gerador e painel de saúde de senhas, lixeira (30 dias), histórico de senhas, proteção contra prints e backups criptografados <code>.cofre</code>.</p>
+      <p>Cofre pessoal de senhas, cartões, documentos e notas seguras para Windows <em>(versão mobile em breve)</em>. Conta com <strong>criptografia AES-256-GCM + scrypt</strong>, gerador e painel de saúde de senhas, lixeira (30 dias), histórico de senhas, proteção contra prints e backups criptografados <code>.cofre</code>.</p>
       <p><code>Electron</code> <code>Node.js</code> <code>JavaScript</code> <code>AES-256-GCM</code> <code>scrypt</code></p>
     </td>
   </tr>
@@ -121,9 +123,9 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
   <img src="https://skills.syvixor.com/api/icons?i=ts,js,python,cpp,html,css" alt="Linguagens" />
 </p>
 
-**Frontend, Desktop & Games**
+**Frontend, Desktop, Mobile & Games**
 <p>
-  <img src="https://skills.syvixor.com/api/icons?i=react,reactrouter,tailwindcss,vite,electron,godot" alt="Frontend, Desktop e Games" />
+  <img src="https://skills.syvixor.com/api/icons?i=react,reactrouter,tailwindcss,vite,electron,godot" alt="Frontend, Desktop, Mobile e Games" />
 </p>
 
 **Backend, APIs & Bancos de Dados**
