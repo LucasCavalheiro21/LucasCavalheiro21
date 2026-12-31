@@ -118,37 +118,23 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
 
 **Linguagens**
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,html,css&theme=dark" alt="Linguagens" />
+  <img src="https://skills.syvixor.com/api/icons?i=ts,js,python,cpp,html,css" alt="Linguagens" />
 </p>
 
 **Frontend, Desktop & Games**
 <p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,vite,electron,godot&theme=dark" alt="Frontend, Desktop e Games" />
+  <img src="https://skills.syvixor.com/api/icons?i=react,reactrouter,tailwindcss,vite,electron,godot" alt="Frontend, Desktop e Games" />
 </p>
 
-**Backend & Bancos de Dados**
+**Backend, APIs & Bancos de Dados**
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mysql,sqlite&theme=dark" alt="Backend e Bancos de Dados" />
+  <img src="https://skills.syvixor.com/api/icons?i=nodejs,express,prisma,zod,axios,postgresql,mysql,sqlite" alt="Backend, APIs e Bancos de Dados" />
 </p>
 
 **Ferramentas, Embarcados & Qualidade**
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vitest,arduino&theme=dark" alt="Ferramentas, Embarcados e Qualidade" />
+  <img src="https://skills.syvixor.com/api/icons?i=git,github,vscode,figma,vitest,insomnia,dbeaver,npm,arduino" alt="Ferramentas, Embarcados e Qualidade" />
 </p>
-
-<details>
-  <summary>Outras bibliotecas & ferramentas no dia a dia</summary>
-  <br/>
-  <p>
-    <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
-    <img src="https://img.shields.io/badge/Axios-671ddf?style=flat-square&logo=axios&logoColor=white" alt="Axios" />
-    <img src="https://img.shields.io/badge/React_Router-CA4245?style=flat-square&logo=react-router&logoColor=white" alt="React Router" />
-    <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square&logo=api&logoColor=white" alt="REST API" />
-    <img src="https://img.shields.io/badge/Insomnia-5849be?style=flat-square&logo=insomnia&logoColor=white" alt="Insomnia" />
-    <img src="https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white" alt="DBeaver" />
-    <img src="https://img.shields.io/badge/electron--builder-1e293b?style=flat-square&logo=electron&logoColor=61DAFB" alt="electron-builder" />
-  </p>
-</details>
 
 ---
 
