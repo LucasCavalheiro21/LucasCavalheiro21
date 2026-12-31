@@ -88,9 +88,29 @@ Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira 
       <p><code>C++</code> <code>ESP32</code> <code>Arduino</code> <code>Controle PID</code> <code>Sistemas Embarcados</code></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>📚 <a href="https://github.com/LucasCavalheiro21/avanti-frontend">SkillMatch</a> (<a href="https://github.com/LucasCavalheiro21/avanti-backend">Backend</a>)</strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/Full%20Stack-6366f1?style=flat-square" alt="Full Stack" />
+        <img src="https://img.shields.io/badge/Bootcamp-Atl%C3%A2ntico%20Avanti-0ea5e9?style=flat-square" alt="Atlântico Avanti" />
+      </p>
+      <p><strong>Banco de Trocas de Conhecimento</strong> desenvolvido na Squad 02 do Bootcamp Atlântico Avanti. Plataforma web colaborativa que conecta pessoas interessadas em aprender novas habilidades a quem quer compartilhar conhecimento gratuitamente.</p>
+      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code> <code>REST API</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>🚨 <a href="https://github.com/LucasCavalheiro21/Vigilante">Vigilante</a></strong></p>
+      <p>
+        <img src="https://img.shields.io/badge/IoT-ESP32-ef4444?style=flat-square" alt="IoT ESP32" />
+        <img src="https://img.shields.io/badge/MicroPython-3776AB?style=flat-square&logo=python&logoColor=white" alt="MicroPython" />
+      </p>
+      <p>Sistema embarcado de <strong>segurança residencial IoT</strong> em MicroPython para ESP32, com servidor web local via sockets, multithreading (<code>_thread</code>), monitoramento de sensores (portão, muro, porta, janela e presença), modo pânico, alarme PWM e acionamento por servo.</p>
+      <p><code>Python</code> <code>MicroPython</code> <code>ESP32</code> <code>Sockets</code> <code>Wi-Fi</code> <code>IoT</code></p>
+    </td>
+  </tr>
 </table>
 
-> 💡 **Outros projetos públicos:** aplicação Full Stack do Bootcamp Atlântico Avanti ([`avanti-frontend`](https://github.com/LucasCavalheiro21/avanti-frontend) & [`avanti-backend`](https://github.com/LucasCavalheiro21/avanti-backend)), além de projetos em Python e C++ como [`Vigilante`](https://github.com/LucasCavalheiro21/Vigilante) e [`Semaforo-2.0`](https://github.com/LucasCavalheiro21/Semaforo-2.0).
+> 💡 **Veja mais:** também desenvolvi o [`Semaforo-2.0`](https://github.com/LucasCavalheiro21/Semaforo-2.0) (semáforo inteligente com sensor ultrassônico e detecção de avanço em C++/Arduino) e outros experimentos na aba de [repositórios](https://github.com/LucasCavalheiro21?tab=repositories).
 
 ---
 
