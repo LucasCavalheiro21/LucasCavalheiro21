@@ -30,12 +30,12 @@
 
 ## 🧑🏻‍💻 Sobre Mim
 
-Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira para o desenvolvimento **Full Stack** e **aplicações desktop**, além de atuar com programação embarcada em robótica universitária. Gosto de transformar ideias em produtos completos — do design e modelagem de dados até segurança, criptografia e empacotamento final — sempre prezando por código limpo e boa arquitetura.
+Sou estudante de **Engenharia Eletrônica na UPE**, direcionando minha carreira para o desenvolvimento **Full Stack** e **aplicações desktop**, além de atuar com programação embarcada em robótica universitária. Gosto de transformar ideias em produtos completos, desde design e modelagem de dados até segurança, criptografia e empacotamento final, sempre prezando por código limpo e boa arquitetura.
 
 - 🎓 **Formação:** Engenharia Eletrônica — Universidade de Pernambuco (UPE)
 - 🤖 **Projeto de Extensão:** Integrante da área de **Programação** do **Carranca** (UPE), desenvolvendo firmware em **C++ / ESP32**, calibração de sensores e controle **PID/PD** para robôs seguidores de linha autônomos
 - 🚀 **Bootcamp:** Desenvolvimento Full Stack na **Escola Atlântico Avanti** (APIs robustas, modelagem de dados e trabalho em squad)
-- 💻 **Foco atual:** Aplicações web e desktop offline-first (`Electron`, `React`, `TypeScript`, `Node.js`, `SQLite`) e jogos mobile (`Godot`)
+- 💻 **Foco atual:** Aplicações web e desktop e jogos mobile
 - 📚 **Estudando:** Arquitetura de software, padrões de projeto, autenticação/segurança, Clean Code e escalabilidade
 - 🎮 **Fora do código:** Animes e jogos, que alimentam meu pensamento estratégico e criatividade
 
