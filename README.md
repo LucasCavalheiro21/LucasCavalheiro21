@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0ea5e9&height=210&section=header&text=Lucas%20Cavalheiro&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%E2%80%A2%20Desktop%20%26%20Mobile%20%E2%80%A2%20Engenharia%20Eletr%C3%B4nica&descSize=17&descAlignY=62&animation=fadeIn" alt="Lucas Cavalheiro Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:0ea5e9&height=210&section=header&text=Lucas%20Cavalheiro&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%E2%80%A2%20Desktop%20e%20Mobile%20%E2%80%A2%20Engenharia%20Eletr%C3%B4nica&descSize=17&descAlignY=62&animation=fadeIn" alt="Lucas Cavalheiro Banner" />
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/LucasCavalheiro21">
