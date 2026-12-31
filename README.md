@@ -5,7 +5,7 @@
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/LucasCavalheiro21">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Construindo+apps+desktop+offline+com+Electron+%26+SQLite;Desenvolvedor+Full+Stack+com+React%2C+TypeScript+%26+Node.js;Programa%C3%A7%C3%A3o+de+rob%C3%B4s+aut%C3%B4nomos+no+Projeto+Carranca+(UPE);Criando+jogos+mobile+em+Godot+%26+projetos+embarcados+em+C%2B%2B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Construindo+apps+desktop+com+Electron+%26+SQLite;Desenvolvedor+Full+Stack+com+React%2C+TypeScript+%26+Node.js;Programa%C3%A7%C3%A3o+de+rob%C3%B4s+aut%C3%B4nomos+no+Projeto+Carranca+(UPE);Criando+jogos+mobile+%26+projetos+embarcados+em+C%2B%2B" alt="Typing SVG" />
 </a>
 
 <br/>
